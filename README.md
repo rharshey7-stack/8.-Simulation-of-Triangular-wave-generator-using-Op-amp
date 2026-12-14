@@ -1,4 +1,4 @@
-# 8.-Simulation-of-Triangular-wave-generator-using-Op-amp
+ # 8.-Simulation-of-Triangular-wave-generator-using-Op-amp
 **Aim:**
 To Simulate Triangular-wave-generator using Op-amp
 
@@ -16,9 +16,11 @@ To Simulate Triangular-wave-generator using Op-amp
  
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/f34a3da7-c942-49af-bcf0-2ed3d0f21ca8" />
 
 
   **Output waveform**
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/947ac713-9566-40a4-b047-da53f59b8e1a" />
 
 
 
